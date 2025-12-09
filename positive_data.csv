@@ -1,0 +1,12 @@
+id,title,emotion,label,label_gt,clean_title,label_cluster,predicted_label
+15302,i feeling strange energies,surprise,1,1,i feeling strange energies,2,0
+8112,i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song,surprise,1,1,i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song,0,0
+1397,i remember feeling amazed,surprise,1,1,i remember feeling amazed,9,1
+3656,i pick up the cards i feel a shiver go up my spine and i just feel so curious,surprise,1,1,i pick up the cards i feel a shiver go up my spine and i just feel so curious,9,0
+9485,i feels shocked looking at the elder fitch twin,surprise,1,1,i feels shocked looking at the elder fitch twin,0,0
+247,i was feeling so overwhelmed that i asked my bqff to keep of them at her house until theyre ready to be loaded so i dont feel so behind,surprise,1,1,i was feeling so overwhelmed that i asked my bqff to keep of them at her house until theyre ready to be loaded so i dont feel so behind,9,0
+3504,i have seen heard and read over the past couple of days i am left feeling impressed by more than a few companies,surprise,1,1,i have seen heard and read over the past couple of days i am left feeling impressed by more than a few companies,0,0
+1866,i feel a strange sense of legacy,surprise,1,1,i feel a strange sense of legacy,2,0
+2521,i feel a remembrance of the strange by justin aryiku falls into the latter category,surprise,1,1,i feel a remembrance of the strange by justin aryiku falls into the latter category,2,0
+11882,i feel kind of strange,surprise,1,1,i feel kind of strange,2,0
+6059,i feel about strange brew,surprise,1,1,i feel about strange brew,2,0
