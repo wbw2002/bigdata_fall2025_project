@@ -3,7 +3,6 @@ import numpy as np
 from scipy.stats import beta
 import pandas as pd
 
-
 class ThompsonSampler:
     """
     Thompson Sampling over clusters (“bandits”).

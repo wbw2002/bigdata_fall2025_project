@@ -56,7 +56,29 @@ class BertFineTuner:
         else:
             test = test.reset_index(drop=True)
         def tokenize_function(element):
-            return self.tokenizer(element['title'], padding="max_length", truncation=True, max_length=256)
+            # 1. 先判断用哪个字段当文本
+            if "title" in element:
+                texts = element["title"]
+            elif "text" in element:
+                texts = element["text"]
+            else:
+                # 如果既没有 title 也没有 text，说明列名不对
+                raise KeyError("No 'title' or 'text' column found in dataset")
+
+            # 2. 确保全部是字符串（避免 NaN / None / 数字）
+            if isinstance(texts, str):
+                texts = [texts]
+            else:
+                texts = ["" if t is None else str(t) for t in texts]
+
+            # 3. 调 tokenizer
+            return self.tokenizer(
+                texts,
+                padding="max_length",
+                truncation=True,
+                max_length=256,
+            )
+            #return self.tokenizer(element['title'], padding="max_length", truncation=True, max_length=256)
         #change max_length to 256 when training emotion datset, change to 512 when training r8
 
         dataset_train = Dataset.from_pandas(train[["title", "label"]])

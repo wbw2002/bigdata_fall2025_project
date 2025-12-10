@@ -1,12 +1,364 @@
-id,title,emotion,label,label_gt,clean_title,label_cluster,predicted_label
-15302,i feeling strange energies,surprise,1,1,i feeling strange energies,2,0
-8112,i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song,surprise,1,1,i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song,0,0
-1397,i remember feeling amazed,surprise,1,1,i remember feeling amazed,9,1
-3656,i pick up the cards i feel a shiver go up my spine and i just feel so curious,surprise,1,1,i pick up the cards i feel a shiver go up my spine and i just feel so curious,9,0
-9485,i feels shocked looking at the elder fitch twin,surprise,1,1,i feels shocked looking at the elder fitch twin,0,0
-247,i was feeling so overwhelmed that i asked my bqff to keep of them at her house until theyre ready to be loaded so i dont feel so behind,surprise,1,1,i was feeling so overwhelmed that i asked my bqff to keep of them at her house until theyre ready to be loaded so i dont feel so behind,9,0
-3504,i have seen heard and read over the past couple of days i am left feeling impressed by more than a few companies,surprise,1,1,i have seen heard and read over the past couple of days i am left feeling impressed by more than a few companies,0,0
-1866,i feel a strange sense of legacy,surprise,1,1,i feel a strange sense of legacy,2,0
-2521,i feel a remembrance of the strange by justin aryiku falls into the latter category,surprise,1,1,i feel a remembrance of the strange by justin aryiku falls into the latter category,2,0
-11882,i feel kind of strange,surprise,1,1,i feel kind of strange,2,0
-6059,i feel about strange brew,surprise,1,1,i feel about strange brew,2,0
+id,title,text,topic,label,split,clean_title,label_cluster,predicted_label
+test_559,CHINA RAISES GRAIN PURCHASE PRICES,"China has raised the state purchase
+prices of corn, rice, cottonseed and shelled peanuts from April
+1 to encourage farmers to grow them, the official China
+Commercial Daily said.
+    The paper said the price paid for corn from 14 northern
+provinces, cities and regions has increased by one yuan per 50
+kg. A foreign agricultural expert said the rise will take the
+price to 17 fen per jin (0.5 kg) from 16 fen.
+    The paper said the price for long-grained rice from 10
+southern provinces and cities was raised by 1.5 yuan per 50 kg.
+    The paper said the price for round-grained rice from 11
+provinces, regions and cities in central, east and northwest
+China has been increased by 1.75 yuan per 50 kg. It gave no
+more price details.
+    It said local authorities must inform farmers of the price
+increases before farmers begin planting, to encourage
+production of grains and oilseeds.
+    Chinese officials have said farmers are unwilling to grow
+grain because they can earn more from other crops.
+ REUTER
+",grain,1,test,china raises grain purchase prices,8,1
+train_199,TRADERS DETAIL FRENCH CEREAL EXPORT REQUESTS,"French operators last Friday requested
+licences to export 10,500 tonnes of free market maize, 11,950
+tonnes of free market barley and 13,000 of soft wheat flour to
+non-EC countries, at prefixed daily (droit commun) rebates,
+French trade sources said.
+    The latest requests for the maize were for export to
+Switzerland, Austria and Lichtenstein at a maximum daily rebate
+prefixed last Friday at 141 Ecus a tonne against a previous 20
+Ecu daily rebate.
+    The special daily rebate for maize was set in the context
+of a Commission commitment to grant this season rebates for the
+export of 500,000 tonnes of French maize to non-EC countries,
+in compensation for concessions to the U.S. in the recent
+dispute over grain sales to Spain.
+    If the latest French requests are accepted as expected,
+this will bring the total of French maize exported in this
+context to 25,500 tonnes.
+    The Commission last Thursday granted weekly rebates for the
+sale of 15,000 tonnes of free market maize to non-EC countries.
+    Requests for barley were for export to Switzerland, Austria
+and Lichtenstein, Ceuta and Melilla at an unchanged pre-fixed
+restitution of 125 Ecus a tonne, while requests for soft wheat
+flour were for export to various non-EC countries at an
+unchanged 178 Ecus a tonne.
+ Reuter
+",grain,1,train,traders detail french cereal export requests,0,0
+train_992,HOUSE 0/92 FARM PLAN MARKUP DELAYED TILL TUESDAY,"A House Agriculture Committee meeting
+to draft a disaster aid bill containing a controversial 0/92
+provision has been postponed until next Tuesday, committee
+staff members announced.
+    The bill contains a provision implementing a 0/92 acreage
+reduction plan for 1986 wheat and 1987 winter wheat, thereby
+making payments available to farmers who were not able to plant
+last year's winter wheat crop because of flooding.
+    Controversy exists over whether the 0/92 provisions of the
+bill should be expanded, cut back or left as is.
+ Reuter
+",grain,1,train,house 092 farm plan markup delayed till tuesday,7,0
+train_729,AMERICAN FARM BUREAU OPPOSES FARM BILL CHANGES,"The directors of the American Farm
+Bureau, the nation's largest farm organization, voted Tuesday
+to urge Congress to leave the 1985 farm bill in place without
+alterations.
+    ""We are solidly opposed to opening up the 1985 farm bill,""
+said Dean Kleckner, president. ""The current farm bill has been
+in place for just a little over a year and in our judgment
+there is more to be gained at the present time from maintaining
+the legislation.
+    ""Several independent studies ... indicate the 1985 farm
+bill is better on balance than any of the alternatives being
+advanced,"" Kleckner said.
+    The Farm Bureau also urged Agriculture Secretary Richard
+Lyng to adjust the loan rate for 1987 crop soybeans as much as
+he deems possible under the farm bill to keep soybeans
+competitive in the world market.
+    A Farm Bureau proposal suggests that producers should be
+eligible for supplemental payments in the form of PIK
+certificates for the difference between 5.02 dlrs a bushel and
+the new loan rate.
+    The organization also urged Lyng to authorize deficiency
+payments to farmers who were unable to plant 1987 winter wheat
+because of adverse weather.
+ Reuter
+",grain,1,train,american farm bureau opposes farm bill changes,3,0
+train_4968,"TRADE SEES U.S. CORN EXPORTS UP, WHEAT/BEANS OFF","Grain traders and analysts expect lower
+wheat and soybean exports and higher corn exports than a year
+ago in the USDA's export inspection report today.
+    Corn export guesses ranged from 27.0 mln to 32.0 mln
+bushels, compared with the 27.6 mln inspected last week and
+20.5 mln a year ago.
+    Soybean export guesses ranged from 14.0 mln to 16.0 mln, up
+from the 13.4 mln inspected last week but below the 25.5 mln
+reported a year ago.
+    Wheat estimates ranged from 11.0 mln to 14.0 mln bushels,
+compared with 12.0 mln reported last week and 18.3 mln a year
+ago.
+ Reuter
+",grain,1,train,trade sees us corn exports up wheatbeans off,2,1
+train_3152,BRAZIL REJECTS ALL OFFERS AT WHEAT TENDER,"Brazil rejected all offers at
+tonight's wheat tender, a Brazilian Wheat Board spokesman said.
+    He said no date had been set for the next tender.
+ Reuter
+",grain,1,train,brazil rejects all offers at wheat tender,4,1
+test_1675,"PAKISTAN ALLOWS PRIVATE COTTON, RICE EXPORTS","The Pakistani government allowed the
+private sector to export cotton and rice in a new trade policy
+announced to cover the next three years.
+    Commerce and Planning Minister Mahbubul Haq said in a
+televised speech it was also decided to allow duty-free import
+of cotton yarn.
+    Cotton and rice are Pakistan's main exports, which have
+been handled exclusively by state corporations since early
+1970s. Haq said now the private sector would export cotton and
+rice along with the state corporations.
+    He said duty-free import of cotton yarn was allowed to make
+high quality yarn available to local ancillary industries and
+to enable them to compete effectively in the world market. This
+would help overcome domestic shortages of yarn, he said.
+ Reuter
+",grain,1,test,pakistan allows private cotton rice exports,7,0
+train_4940,SRI LANKA APPEALS FOR DROUGHT RELIEF AID,"Sri Lanka has appealed to 24 countries
+for emergency aid to help 2.4 mln villagers affected by the
+country's worst drought in 36 years, government officials said.
+    Embassies received letters over the weekend outlining aid
+needed for a sixth of Sri Lanka's population in 13 districts.
+    The letter said the government had to step in ""to avert
+serious economic hardship"" and because the Social Services
+Ministry had already used up its entire 1987 budget provision
+of 23 mln rupees by distributing help to the worst hit areas.
+    The letter said 548.76 mln rupees were needed for a six
+month period, at least until the May-September (Yala) rice crop
+was harvested. Over 25,000 tonnes of wheat, rice, flour and
+other cereals were required, it said, along with supplies of
+sugar, lentils, dried or canned fish and milk.
+    In some of the most seriously affected districts, the Maha
+(October 1986-April 1987) crop had been ""almost completely
+devastated,"" the letter said. Maha paddy output was now
+estimated at 70 mln bushels, 20 mln less than originally
+expected.
+    There were two scenarios for the Yala crop, with a high
+forecast of around 40 mln bushels conditional on adequate
+rainfall within the next three to four weeks.
+    ""Should the present drought continue, however, production is
+estimated at around 20 mln bushels,"" the letter added.
+    Total estimated paddy output for 1987 would be between 90
+and 110 mln bushels, or 1.35 to 1.65 mln tonnes of rice. Last
+year's output was 124 mln bushels, down from 127 mln in 1985.
+    The letter said villagers in most seriously affected
+districts had been deprived of any means of subsistence because
+subsidiary crops had also failed.
+    It said the government's current budget did not permit it
+to provide sustained and adequate relief to those affected.
+""Revenue has been adversely affected by depressed commodity
+prices and slowing of the economy. Defence commitments continue
+to exert pressure on the expenditure side.""
+    The 548.76 mln cash would cover payments of 150 rupees per
+month for each family, as well as handling, transport and
+distribution of emergency food. But such an outlay of funds by
+the government would not be possible without seriously
+impairing development projects, or ""greatly fuelling inflation""
+in the economy, the letter said.
+    The letter said the Food Department would be able to
+release wheat and rice from the buffer stock to meet the
+immediate cereal requirements ""provided such stocks are replaced
+subsequently.""
+    The Meteorological Department said the country was
+experiencing its worst drought since 1951 and the four-month
+dry spell prevailing in most of the areas would only break when
+the monsoon rains fell in late May.
+    The letter said some areas had been experiencing the
+drought since August, and in the rice growing district of
+Kurunegala there had been no effective rainfall since June
+1986.
+ Reuter
+",grain,1,train,sri lanka appeals for drought relief aid,4,0
+train_4643,CHINA SWITCHES U.S. WHEAT TO 1987/88 FROM 86/87,"China has switched purchases of U.S.
+wheat totaling 60,000 tonnes from the 1986/87 season, which
+began June 1, to 1987/88 season delivery, the U.S. Agriculture
+Department said.
+    The department said outstanding wheat sales to China for
+the current season amount to 90,000 tonnes and sales for
+delivery in the 1987/88 season amount to 910,000 tonnes.
+    Total corn commitments for the 1986/87 season total
+1,015,800 tonnes, the department said.
+ Reuter
+",grain,1,train,china switches us wheat to 198788 from 8687,7,1
+test_789,"U.S. EXPORTERS REPORT 350,000 TONNES CORN SOLD TO UNKNOWN DESTINATIONS FOR 1986/87",,grain,1,test,us exporters report 350000 tonnes corn sold to unknown destinations for 198687,7,0
+test_2340,SOVIETS OUTLINE 1988 ECONOMIC TARGETS,"The Soviet Union outlined its economic
+targets for 1988 on Monday, stressing the need to improve
+standards in the country's sluggish engineering industry.
+    Planning chief Nikolai Talyzin told the Supreme Soviet
+industrial output should rise by 4.5 pct in 1988, up from a
+planned 4.4 pct in 1987. It rose 3.6 pct in Jan-Sept 1987.
+    Talyzin said national income, the nearest Soviet equivalent
+to gross national product, should rise by 4.3 pct against a
+planned 4.1 pct this year. Gross national product measures the
+output of a country's goods and services.
+    He said the Kremlin planned to produce 235 mln tonnes of
+grain in 1988 versus a planned 232 mln this year. Moscow
+produced 210 mln tonnes in 1986.
+    Kremlin leader Mikhail Gorbachev has described
+machine-builing as a sector whose rapid modernization is
+essential if the Soviet Union is to compete effectively on
+world markets.
+    ""Certain difficulties have arisen this year in the
+machine-building industry. The economy is not receiving a
+considerable amount of the equipment that it requires,"" said
+Talyzin, who heads the state planning committee GOSPLAN.
+    Soviet data show the machine-building industry, which makes
+machine tools, instruments and other engineering goods,
+increased output by 3.3 pct in the first nine months of 1987
+compared with the same period last year.
+    However, this was far below the 7.3 pct increase planned
+for the industry for the whole of 1988.
+    Talyzin said the ruling Politburo had concluded at a recent
+meeting that an improvement in economic performance depended to
+a large extent on conserving resources better. ""Large-scale
+measures are planned to save resources,"" he said.
+    Finance Minister Boris Gostev told the Supreme Soviet that
+defense spending in 1988 would total 32 billion dlrs, the same
+figure as was announced last year.
+    Western governments view official Soviet estimates for
+defense spending as highly understated, but say the real figure
+is hard to calculate because Soviet military industries are
+intertwined with the civilian economy.
+    Talyzin said the Kremlin also decided to increase spending
+next year on medical services, education, pensions and social
+insurance schemes.
+ Reuter
+",grain,1,test,soviets outline 1988 economic targets,2,0
+test_109,BRAZIL GRAIN HARVEST FACES STORAGE PROBLEMS,"Storage problems with Brazil's record
+grain crop are likely to result in losses of about five mln
+tonnes, an Agriculture Ministry spokesman said.
+    Ministry spokesman Leonardo Brito, speaking from Brasilia,
+told Reuters he believed that about five mln tonnes of this
+year's estimated crop of 65 mln tonnes would be lost.
+    He said part of this would be the normal loss inevitable in
+harvesting, but that most of it would stem from storage
+problems.
+    Brazil has a storage capacity of 66 mln tonnes,
+theoretically sufficient for the crop.
+    But Brito said that the storage capacity was badly
+distributed. The states of Sao Paulo, Parana and Rio Grande do
+Sul had between them 70 pct of the nation's capacity, but were
+responsible for only 50 to 60 pct of production.
+    The biggest problems are concentrated in the Centre-West
+growing regions, where rising production has outpaced storage
+capacity.
+    Brito said the Centre-West, whose crops include soya and
+maize, had between 30 and 40 pct of the nation's grains
+production but only 20 pct of its storage space.
+    In addition to the poor distribution of storage units,
+there is the problem that too much of the capacity is geared to
+storing grain in sacks, while not enough is suitable for
+storing loose grain, Brito said.
+    Finally, there is a shortage of lorries to transport the
+crops.
+    The sheer scale of the task in transporting the record crop
+has been evident from television reports, which have shown
+enormous queues of lorries waiting outside granaries.
+ Reuter
+",grain,1,test,brazil grain harvest faces storage problems,9,0
+train_556,BANGLADESH PASSES ON TENDER FOR SOFT WHEAT,"Bangladesh passed on its weekend tender
+for 100,000 tonnes of optional origin soft wheat, private
+export sources said.
+ Reuter
+",grain,1,train,bangladesh passes on tender for soft wheat,5,1
+test_311,ARGENTINE GRAIN BELT WEATHER REPORT,"ARGENTINE GRAIN BELT TEMPERATURES
+(CENTIGRADE) AND RAIN (MM) IN THE 24 HOURS TO 12.00 GMT WERE:
+    ...............MAX TEMP..MIN TEMP..RAINFALL
+    BUENOS AIRES.......24.......12............0
+    BAHIA BLANCA.......22........7............0
+    TRES ARROYOS.......22........8............0
+    TANDIL.............22........7............0
+    JUNIN..............24.......11............0
+    SANTA ROSA.........--........6............0
+    CORDOBA............23.......12............1
+    SANTA FE...........21.......18...........17 REUTER
+",grain,1,test,argentine grain belt weather report,7,1
+train_1243,ARGENTINA UNAFFECTED BY BRAZIL'S MAIZE DECISION,"A government official said that a
+decision by Brazil not to import maize because it forecast a
+record harvest would not affect Argentina's exports.
+    ""We have heard nothing about this, but if Brazil has decided
+not to import maize that is no problem for us as it is not one
+of our main customers,"" Agriculture, Livestock and Fisheries
+Under-Secretary Miguel Braceras said.
+    Private sources also said Argentina's exports would not be
+affected by Brazil's decision, which Agriculture Minister Iris
+Resende announced yesterday in Sao Paulo.
+    Brazil had not asked for any Argentine maize, they said.
+    They also said a smaller crop and adverse weather this
+summer in Argentina had reduced production.
+    Braceras said that last year Brazil bought 800,000 tonnes
+of Argentine maize but in some years it had not imported any
+from Argentina.
+    The Soviet Union was Argentina's main customer and Japan
+was also becoming a bigger importer of the country's maize, he
+said.
+ Reuter
+",grain,1,train,argentina unaffected by brazils maize decision,7,1
+train_3143,"ARGENTINE MAIZE, SOYBEAN FORECASTS FALL","Argentine grain growers reduced
+their estimates for maize and soybean production in the current
+harvest in the week to yesterday, trade sources said.
+    Soybean production for 1986/87 is now estimated to reach
+between 7.7 and eight mln tonnes, versus 7.8 to 8.2 mln tonnes
+estimated a week ago and eight to 8.4 mln tonnes estimated in
+mid-February.
+    But even the lowest of those estimates would be 8.5 to 12.7
+pct greater than last year's total of 7.1 mln tonnes, according
+to official figures, and would be a new record.
+    The total area planted with soybeans for this harvest was a
+record 3.7 to 3.8 mln hectares and increased 10.8 to 13.8 pct
+compared to the 3.3 mln hectares planted last year.
+    The change in yield estimates is due to very high
+temperatures and inadequate rainfall since early in the year in
+the soybean-producing belt of southern Cordoba and Santa Fe and
+northern Buenos Aires province.
+    The heat and lack of rain combined to leave many soybean
+pods empty, especially in Cordoba.
+    Intense rains in recent weeks did not affect crops, since
+rainfall was slight in most main soybean-producing areas.
+    Rains in the week to yesterday were isolated and weak in
+Buenos Aires province, totalling between one and 10 mm. There
+was no recorded rain in other grain-producing provinces.
+    With clear skies and seasonable temperatures, fields were
+able to dry in areas that had received heavy rains in recent
+weeks, allowing growers to accelerate the pace of maize,
+sunflower and sorghum harvesting.
+    Crops were considered in generally good condition, though
+it is still too early to judge whether the intense rains of
+recent weeks caused any long-term damage.
+    The maize harvest advanced to between 20 and 22 pct of the
+total area planted, compared to 13 to 15 pct a week ago.
+    Total area planted with maize for this harvest stood at
+3.58 to 3.78 mln hectares, down two to seven pct from the 3.85
+mln hectares planted in the previous harvest.
+    Total production for the current maize harvest is expected
+to reach between 9.9 and 10.1 mln tonnes, versus 10 to 10.2 mln
+tonnes estimated a week ago. The new figure is 21.1 to 22.7 pct
+lower than the 12.8 mln tonnes produced in the last harvest,
+according to official figures.
+    The sunflower harvest advanced to between 20 and 23 pct of
+total planted area, versus 15 to 18 pct a week ago.
+    Total area planted with sunflower for this harvest was two
+to 2.2 mln hectares, or 29.9 to 36.3 pct lower than the record
+3.14 mln hectares planted in the 1985/86 harvest.
+    The current harvest's volume was again expected to be
+between 2.3 and 2.6 mln tonnes, or 34.1 to 41.5 pct lower than
+last harvest's record 4.1 mln tonnes.
+    Yields varied widely from area to area, and growers feared
+that heavy rains in recent weeks may have taken their toll on
+crops and, consequently, on total production volume.
+    The sorghum harvest reached between nine and 11 pct of
+total planted area, compared to four to six pct a week ago.
+    Total area planted with sorghum stood at between 1.2 and
+1.3 mln hectares, or 10.3 to 15.2 pct lower than the 1.4 mln
+hectares planted in the previous harvest.
+    Estimates for total sorghum production this harvest
+remained at 3.2 to 3.5 mln tonnes again this week, or 16.7 to
+22 pct lower than last harvest's total volume of 4.1 to 4.2 mln
+tonnes.
+ Reuter
+",grain,1,train,argentine maize soybean forecasts fall,8,0
+train_5324,"USDA PUTS MARCH 1 U.S. WHEAT STOCKS AT  2,253,143,000 BU",,grain,1,train,usda puts march 1 us wheat stocks at 2253143000 bu,4,0
